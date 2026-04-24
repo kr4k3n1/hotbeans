@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Hot Beans Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">HOT <span>BEANS</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="jobs.html">Jobs</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <h2>About Hot Beans Web</h2>
+            <div class="two-col">
+                <div>
+                    <p>Hot Beans Web was founded in 2014 in Leamington Spa with one goal: to combine real client work with real training. We wanted a place where new developers could learn properly, while still doing meaningful projects for paying customers.</p>
+                    <p style="margin-top:12px;">Today we are a team of around 25 developers, designers and project managers. We work with small businesses, charities, and a growing number of national clients. Our trainee scheme takes on around 10 new starters every year.</p>
+                    <p style="margin-top:12px;">We believe good code, good coffee and good people go together.</p>
+                </div>
+                <div class="photo-box"><img src="images/office.jpg" alt="React job" style="width:100%; border-radius:8px;"></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color:#f1e7d8;">
+        <div class="container">
+            <h2>Meet the Team</h2>
+            <div class="grid">
+                <div class="card team-card"><div class="avatar"><img src="images/brownlady.jpeg"></div><h3>Maya Thind</h3><p>Senior Frontend Engineer</p></div>
+                <div class="card team-card"><div class="avatar"><img src="images/images.jpeg"></div><h3>Olu Adeyemi</h3><p>Full-stack Developer</p></div>
+                <div class="card team-card"><div class="avatar"><img src="images/indian.jpeg"></div><h3>Priya Bawa</h3><p>UI / UX Designer</p></div>
+                <div class="card team-card"><div class="avatar"><img src="images/whiteoffice.jpg"></div><h3>James Roberts</h3><p>Lead Developer</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div><h4>Hot Beans Web</h4><p>Building careers and websites in Leamington Spa since 2014.</p></div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>12 Bath Street</li>
+                        <li>Leamington Spa, CV31 3AE</li>
+                        <li>01926 123 456</li>
+                        <li><a href="mailto:hello@hotbeansweb.co.uk">hello@hotbeansweb.co.uk</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="jobs.html">Open jobs</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="apply.html">Apply</a></li>
+                    </ul>
+                </div>
+<div class="newsletter" id="newsletterBox">
+    <h4>Newsletter</h4>
+    <p>Sign up for jobs and course news.</p>
+
+    <form id="newsletterForm">
+        <input type="email" name="email" placeholder="your@email.com" required>
+        <button type="submit" class="btn" style="margin-top:8px;">Subscribe</button>
+    </form>
+</div>
+
+
+<div id="thankYouText" style="display:none;">
+    <h4>Thank you for subscribing!</h4>
+</div>
+        <script>
+document.getElementById("newsletterForm").addEventListener("submit", function(e) {
+    e.preventDefault(); 
+
+   
+    document.getElementById("newsletterBox").style.display = "none";
+
+ 
+    document.getElementById("thankYouText").style.display = "block";
+});
+</script>
+    </footer>
+</body>
+</html>

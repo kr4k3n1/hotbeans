@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Hot Beans Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">HOT <span>BEANS</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="jobs.html">Jobs</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <h2>Recommended Courses</h2>
+            <p>If you want to apply for a trainee role with us, we suggest finishing one or two of these short courses first.</p>
+
+            <div class="grid">
+                <a href="https://www.udemy.com/course/get-started-with-html-css-the-frontend-developer-bootcamp/?utm_source=chatgpt.com" target="_blank" class="card-link">
+        <div class="card">
+        <span class="tag">Beginner</span>
+        <h3>HTML &amp; CSS Foundations</h3>
+        <p>4 weeks &middot; Online</p>
+        <p class="salary">&pound;120</p>
+        <p>Learn the building blocks of every website, from tags to responsive layouts.</p>
+    </div>
+</a>
+                <div class="card">
+                    <a href="https://www.coursera.org/learn/packt-the-front-end-web-developer-bootcamp-html-css-js-and-react-iano0?utm_source=chatgpt.com" target="_blank" class="card-link">
+                    <span class="tag">Intermediate</span>
+                    <h3>JavaScript Essentials</h3>
+                    <p>6 weeks &middot; Online</p>
+                    <p class="salary">&pound;180</p>
+                    <p>Variables, functions, the DOM and your first interactive web pages.</p>
+                </a>
+                </div>
+                <div class="card">
+                    <a href="https://www.udemy.com/course/html-css-javascript-react-online-certification-course/?utm_source=chatgpt.com" target="_blank" class="card-link">
+                    <span class="tag">Intermediate</span>
+                    <h3>Responsive Web Design</h3>
+                    <p>3 weeks &middot; Online</p>
+                    <p class="salary">&pound;90</p>
+                    <p>Flexbox, Grid, media queries and mobile-first design in practice.</p>
+               </a>
+                </div>
+                <div class="card">
+                    <a href="https://www.coursera.org/learn/packt-the-front-end-web-developer-bootcamp-html-css-js-and-react-iano0?utm_source=chatgpt.com" target="_blank" class="card-link">
+                    <span class="tag">Advanced</span>
+                    <h3>Intro to React</h3>
+                    <p>8 weeks &middot; Hybrid</p>
+                    <p class="salary">&pound;240</p>
+                    <p>Components, state and building a real single-page app from scratch.</p>
+                </a>
+                </div>
+                <div class="card">
+                    <span class="tag">Beginner</span>
+                    <h3>Working with Git</h3>
+                    <p>2 weeks &middot; Online</p>
+                    <p class="salary">&pound;60</p>
+                    <p>Version control basics and how teams use GitHub day to day.</p>
+                    <a href="https://www.udemy.com/course/get-started-with-html-css-the-frontend-developer-bootcamp/?utm_source=chatgpt.com" target="_blank" class="card-link">
+                    </a>
+                </div>
+                <div class="card">
+                    <span class="tag">Advanced</span>
+                    <h3>Web Accessibility</h3>
+                    <p>3 weeks &middot; Online</p>
+                    <p class="salary">&pound;110</p>
+                    <p>WCAG, screen readers and how to build sites that work for everyone.</p>
+                    <a href="https://www.reed.co.uk/courses/full-web-development-course-html-css-bootstrap-and-react/341967?utm_source=chatgpt.com" target="_blank" class="card-link">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div><h4>Hot Beans Web</h4><p>Building careers and websites in Leamington Spa since 2014.</p></div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>12 Bath Street</li>
+                        <li>Leamington Spa, CV31 3AE</li>
+                        <li>01926 123 456</li>
+                        <li><a href="mailto:hello@hotbeansweb.co.uk">hello@hotbeansweb.co.uk</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="jobs.html">Open jobs</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="apply.html">Apply</a></li>
+                    </ul>
+                </div>
+<div class="newsletter" id="newsletterBox">
+    <h4>Newsletter</h4>
+    <p>Sign up for jobs and course news.</p>
+
+    <form id="newsletterForm">
+        <input type="email" name="email" placeholder="your@email.com" required>
+        <button type="submit" class="btn" style="margin-top:8px;">Subscribe</button>
+    </form>
+</div>
+
+
+<div id="thankYouText" style="display:none;">
+    <h4>Thank you for subscribing!</h4>
+</div>
+        <script>
+document.getElementById("newsletterForm").addEventListener("submit", function(e) {
+    e.preventDefault(); 
+
+    document.getElementById("newsletterBox").style.display = "none";
+
+   
+    document.getElementById("thankYouText").style.display = "block";
+});
+</script>
+    </footer>
+</body>
+</html>

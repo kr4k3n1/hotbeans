@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs - Hot Beans Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">HOT <span>BEANS</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="jobs.html" class="active">Jobs</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="apply.html">Apply</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+        <h2>Open Positions</h2>
+        <p>We update this page every Monday.</p>
+
+        <div class="jobs-layout" style="margin-top:25px;">
+            
+            <!-- SIDEBAR -->
+            <aside class="filters">
+                <h4>Job Type</h4>
+                <label><input type="checkbox" value="fulltime" checked> Full-time</label>
+                <label><input type="checkbox" value="parttime"> Part-time</label>
+                <label><input type="checkbox" value="internship"> Internship</label>
+
+                <h4>Location</h4>
+                <label><input type="checkbox" value="onsite" checked> On-site</label>
+                <label><input type="checkbox" value="hybrid" checked> Hybrid</label>
+                <label><input type="checkbox" value="remote"> Remote</label>
+
+                <h4>Tech</h4>
+                <label><input type="checkbox" value="react"> React</label>
+                <label><input type="checkbox" value="node"> Node.js</label>
+                <label><input type="checkbox" value="php"> PHP</label>
+                <label><input type="checkbox" value="design"> Design</label>
+            </aside>
+
+            <!-- JOB LIST -->
+            <div class="grid">
+
+                <div class="card" data-type="fulltime" data-location="remote" data-tech="react">
+                    <span class="tag">React</span>
+                    <h3>Junior React Developer</h3>
+                    <p>Full-time · Remote</p>
+                    <p class="salary">£28,000 - £34,000</p>
+                    <p>Build dashboards for UK retailers.</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+
+                <div class="card" data-type="fulltime" data-location="hybrid" data-tech="node">
+                    <span class="tag">Node</span>
+                    <h3>Frontend Trainee</h3>
+                    <p>Full-time · Hybrid</p>
+                    <p class="salary">£24,000 - £28,000</p>
+                    <p>Two-year training programme.</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+
+                <div class="card" data-type="parttime" data-location="onsite" data-tech="design">
+                    <span class="tag">Design</span>
+                    <h3>UI / UX Designer</h3>
+                    <p>Part-time · On-site</p>
+                    <p class="salary">£26,000 - £30,000</p>
+                    <p>Design websites and apps.</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+
+                <div class="card" data-type="fulltime" data-location="onsite" data-tech="php">
+                    <span class="tag">PHP</span>
+                    <h3>Backend Developer</h3>
+                    <p>Full-time · On-site</p>
+                    <p class="salary">£35,000 - £42,000</p>
+                    <p>Maintain Laravel systems.</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+
+                <!-- NEW JOBS -->
+
+                <div class="card" data-type="internship" data-location="hybrid" data-tech="react">
+                    <span class="tag">React</span>
+                    <h3>Frontend Intern</h3>
+                    <p>Internship · Hybrid</p>
+                    <p class="salary">£18,000</p>
+                    <p>Learn React on real projects.</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+
+                <div class="card" data-type="fulltime" data-location="remote" data-tech="node">
+                    <span class="tag">Node</span>
+                    <h3>Junior Backend Developer</h3>
+                    <p>Full-time · Remote</p>
+                    <p class="salary">£30,000 - £36,000</p>
+                    <p>Build APIs using Node.js.</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+
+                <div class="card" data-type="parttime" data-location="remote" data-tech="design">
+                    <span class="tag">Design</span>
+                    <h3>Graphic Designer</h3>
+                    <p>Part-time · Remote</p>
+                    <p class="salary">£22,000 - £26,000</p>
+                    <p>Create marketing visuals.</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<script>
+const checkboxes = document.querySelectorAll('.filters input');
+const jobs = document.querySelectorAll('.card');
+
+checkboxes.forEach(cb => {
+    cb.addEventListener('change', filterJobs);
+});
+
+function filterJobs() {
+    const activeFilters = {
+        type: [],
+        location: [],
+        tech: []
+    };
+
+    document.querySelectorAll('.filters input:checked').forEach(cb => {
+        const val = cb.value;
+
+        if (['fulltime','parttime','internship'].includes(val)) {
+            activeFilters.type.push(val);
+        } else if (['onsite','hybrid','remote'].includes(val)) {
+            activeFilters.location.push(val);
+        } else {
+            activeFilters.tech.push(val);
+        }
+    });
+
+    jobs.forEach(job => {
+        const matchType = activeFilters.type.length === 0 || activeFilters.type.includes(job.dataset.type);
+        const matchLocation = activeFilters.location.length === 0 || activeFilters.location.includes(job.dataset.location);
+        const matchTech = activeFilters.tech.length === 0 || activeFilters.tech.includes(job.dataset.tech);
+
+        job.style.display = (matchType && matchLocation && matchTech) ? "block" : "none";
+    });
+}
+</script>
+
+<div class="newsletter" id="newsletterBox">
+    <h4>Newsletter</h4>
+    <p>Sign up for jobs and course news.</p>
+
+    <form id="newsletterForm">
+        <input type="email" name="email" placeholder="your@email.com" required>
+        <button type="submit" class="btn" style="margin-top:8px;">Subscribe</button>
+    </form>
+</div>
+
+
+<div id="thankYouText" style="display:none;">
+    <h4>Thank you for subscribing!</h4>
+</div>
+        <script>
+document.getElementById("newsletterForm").addEventListener("submit", function(e) {
+    e.preventDefault(); 
+
+   
+    document.getElementById("newsletterBox").style.display = "none";
+
+ 
+    document.getElementById("thankYouText").style.display = "block";
+});
+</script>
+
+</body>
+</html>

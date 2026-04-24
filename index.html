@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Beans Web - Home</title>
+    <meta name="description" content="Hot Beans Web is a UK web development studio based in Leamington Spa, offering jobs, courses and traineeships.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">HOT <span>BEANS</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="jobs.html">Jobs</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Hot Beans Web</h1>
+        <p>Your future in web development starts here. We train, hire and build great things with great people.</p>
+        <a href="apply.html" class="btn">Apply Now</a>
+        <a href="jobs.html" class="btn btn-outline">View Jobs</a>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Welcome to Hot Beans Web</h2>
+            <p>Hot Beans Web is a small but ambitious web development company based in Leamington Spa. We build websites and web apps for clients across the UK, and we run a trainee programme to help new developers start their careers in the industry.</p>
+            <div class="stats">
+                <div class="stat"><h3>120+</h3><p>Developers placed</p></div>
+                <div class="stat"><h3>15</h3><p>Active courses</p></div>
+                <div class="stat"><h3>10+</h3><p>Years in business</p></div>
+                <div class="stat"><h3>98%</h3><p>Trainee success rate</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color:#f1e7d8;">
+        <div class="container">
+            <h2>Featured Jobs</h2>
+            <div class="grid">
+                <div class="card">
+                    <span class="tag">React</span>
+                    <h3>Junior React Developer</h3>
+                    <p>Full-time &middot; Remote</p>
+                    <p class="salary">&pound;28,000 - &pound;34,000</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+                <div class="card">
+                    <span class="tag">Node</span>
+                    <h3>Frontend Trainee</h3>
+                    <p>Full-time &middot; Hybrid</p>
+                    <p class="salary">&pound;24,000 - &pound;28,000</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+                <div class="card">
+                    <span class="tag">Design</span>
+                    <h3>UI / UX Designer</h3>
+                    <p>Part-time &middot; On-site</p>
+                    <p class="salary">&pound;26,000 - &pound;30,000</p>
+                    <a href="apply.html" class="btn">Apply</a>
+                </div>
+            </div>
+            <p style="margin-top:20px;"><a href="jobs.html">See all open roles &raquo;</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Hot Beans Web</h4>
+                    <p>Building careers and websites in Leamington Spa since 2014.</p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>12 Bath Street</li>
+                        <li>Leamington Spa, CV31 3AE</li>
+                        <li>01926 123 456</li>
+                        <li><a href="mailto:hello@hotbeansweb.co.uk">hello@hotbeansweb.co.uk</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="jobs.html">Open jobs</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="apply.html">Apply</a></li>
+                    </ul>
+                </div>
+                <div class="newsletter" id="newsletterBox">
+    <h4>Newsletter</h4>
+    <p>Sign up for jobs and course news.</p>
+
+    <form id="newsletterForm">
+        <input type="email" name="email" placeholder="your@email.com" required>
+        <button type="submit" class="btn" style="margin-top:8px;">Subscribe</button>
+    </form>
+</div>
+
+
+<div id="thankYouText" style="display:none;">
+    <h4>Thank you for subscribing!</h4>
+</div>
+        <script>
+document.getElementById("newsletterForm").addEventListener("submit", function(e) {
+    e.preventDefault(); 
+
+   
+    document.getElementById("newsletterBox").style.display = "none";
+
+ 
+    document.getElementById("thankYouText").style.display = "block";
+});
+</script>
+        </div>
+    </footer>
+</body>
+</html>
